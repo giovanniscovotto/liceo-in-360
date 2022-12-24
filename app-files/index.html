@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Il liceo in 3D</title>
+  <meta charset="utf-8">
+  <meta name="viewport"
+    content="target-densitydpi=device-dpi, width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+  <style>
+    @-ms-viewport {
+      width: device-width;
+    }
+  </style>
+  <link rel="stylesheet" href="vendor/reset.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" type="image/x-icon" sizes="16x16 32x32 48x48 64x64" href="/img/Logo_icona.svg">
+  <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+
+  <!-- Script jQuery per embed -->
+  <script type=”text/javascript” src=”//ajax.googleapis.com/ajax/libs/jquery/1/jquery.min.js”></script>
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+
+</head>
+
+<body class="multiple-scenes ">
+
+  <div id="pano"></div>
+
+  <div id="sceneList">
+    <ul class="scenes">
+
+    <!-- Scene visibili -->
+
+      <a href="javascript:void(0)" class="scene" data-id="t_ing_01a">
+        <li class="text">Ingresso</li>
+      </a>
+
+      <a href="javascript:void(0)" class="scene" data-id="t_aud_01">
+        <li class="text">Auditorium</li>
+      </a>   
+
+      <a href="javascript:void(0)" class="scene" data-id="t_pal_04">
+        <li class="text">Palestra</li>
+      </a>   
+
+      <a href="javascript:void(0)" class="scene" data-id="1_info_02a">
+        <li class="text">Lab. informatico</li>
+      </a>
+
+      <a href="javascript:void(0)" class="scene" data-id="1_ling_02">
+        <li class="text">Lab. linguistico</li>
+      </a>
+
+      <a href="javascript:void(0)" class="scene" data-id="1_labsf_01a">
+        <li class="text">Lab. di scienze e fisica</li>
+      </a>
+
+
+
+    <!-- Export A -->
+      
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_01a">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_01b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_02a">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_02b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_ing_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cs_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_08">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_09">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_10">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_11">        
+      </a>
+    
+
+    <!-- Export F -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_12">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_13">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_14">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_15">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_03">        
+      </a>
+    
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_04">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_06a">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_06b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_08">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_09">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_10">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_11">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_12">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_13">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_14">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_15">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_16">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_17">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_18">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_19a">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_19b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_pal_20">        
+      </a>
+        
+
+    <!-- Export B -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_16">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_cc_17">        
+      </a>
+    
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_01">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_05a">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_05b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_05c">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="t_aud_07">        
+      </a>
+
+
+    <!-- Export C -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cs_08">        
+      </a>
+    
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_01a">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_01b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_08">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_labsf_09">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cd_08">        
+      </a>
+
+
+    <!-- Export D -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_01">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_02">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_01">        
+      </a>
+    
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_02">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_07a">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_ling_07b">        
+      </a>
+    
+
+    <!-- Export E -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_07">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_08">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_cl_09">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_01">        
+      </a>
+    
+      <!-- <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_02a">        
+      </a> -->
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_02b">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_02c">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_03">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_04">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_05">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_06">        
+      </a>
+    
+      <a href="javascript:void(0)" class="scene hiddenscene" data-id="1_info_07">        
+      </a>
+    
+
+    <!-- <script>
+      // nascosto_t_aud_01.style="display: none; height: 0px;";
+      nascosto_t_aud_02.style="display: none; height: 0px;";
+      nascosto_t_aud_03.style="display: none; height: 0px;";
+      nascosto_t_aud_04.style="display: none; height: 0px;";
+      nascosto_t_aud_05a.style="display: none; height: 0px;";
+      nascosto_t_aud_05b.style="display: none; height: 0px;";
+      nascosto_t_aud_05c.style="display: none; height: 0px;";
+      nascosto_t_aud_06.style="display: none; height: 0px;";
+      nascosto_t_aud_07.style="display: none; height: 0px;";
+      nascosto_t_cc_01.style="display: none; height: 0px;";
+      nascosto_t_cc_02.style="display: none; height: 0px;";
+      nascosto_t_cc_03.style="display: none; height: 0px;";
+      nascosto_t_cc_04.style="display: none; height: 0px;";
+      nascosto_t_cc_05.style="display: none; height: 0px;";
+      nascosto_t_cc_06.style="display: none; height: 0px;";
+      nascosto_t_cc_07.style="display: none; height: 0px;";
+      nascosto_t_cc_08.style="display: none; height: 0px;";
+      nascosto_t_cc_09.style="display: none; height: 0px;";
+      nascosto_t_cc_10.style="display: none; height: 0px;";
+      nascosto_t_cc_11.style="display: none; height: 0px;";
+      nascosto_t_cc_12.style="display: none; height: 0px;";
+      nascosto_t_cc_13.style="display: none; height: 0px;";
+      nascosto_t_cc_14.style="display: none; height: 0px;";
+      nascosto_t_cc_15.style="display: none; height: 0px;";
+      nascosto_t_cc_16.style="display: none; height: 0px;";
+      nascosto_t_cc_17.style="display: none; height: 0px;";
+      nascosto_t_cs_01.style="display: none; height: 0px;";
+      nascosto_t_cs_02.style="display: none; height: 0px;";
+      nascosto_t_cs_03.style="display: none; height: 0px;";
+      nascosto_t_cs_04.style="display: none; height: 0px;";
+      nascosto_t_cs_05.style="display: none; height: 0px;";
+      nascosto_t_cs_06.style="display: none; height: 0px;";
+      nascosto_t_cs_07.style="display: none; height: 0px;";
+      // nascosto_t_ing_01a.style="display: none; height: 0px;";
+      nascosto_t_ing_01b.style="display: none; height: 0px;";
+      nascosto_t_ing_02a.style="display: none; height: 0px;";
+      nascosto_t_ing_02b.style="display: none; height: 0px;";
+      nascosto_t_ing_03.style="display: none; height: 0px;";
+      nascosto_t_ing_04.style="display: none; height: 0px;";
+      nascosto_t_pal_01.style="display: none; height: 0px;";
+      nascosto_t_pal_02.style="display: none; height: 0px;";
+      nascosto_t_pal_03.style="display: none; height: 0px;";
+      // nascosto_t_pal_04.style="display: none; height: 0px;";
+      nascosto_t_pal_05.style="display: none; height: 0px;";
+      nascosto_t_pal_06a.style="display: none; height: 0px;";
+      nascosto_t_pal_06b.style="display: none; height: 0px;";
+      nascosto_t_pal_07.style="display: none; height: 0px;";
+      nascosto_t_pal_08.style="display: none; height: 0px;";
+      nascosto_t_pal_09.style="display: none; height: 0px;";
+      nascosto_t_pal_10.style="display: none; height: 0px;";
+      nascosto_t_pal_11.style="display: none; height: 0px;";
+      nascosto_t_pal_12.style="display: none; height: 0px;";
+      nascosto_t_pal_13.style="display: none; height: 0px;";
+      nascosto_t_pal_14.style="display: none; height: 0px;";
+      nascosto_t_pal_15.style="display: none; height: 0px;";
+      nascosto_t_pal_16.style="display: none; height: 0px;";
+      nascosto_t_pal_17.style="display: none; height: 0px;";
+      nascosto_t_pal_18.style="display: none; height: 0px;";
+      nascosto_t_pal_19a.style="display: none; height: 0px;";
+      nascosto_t_pal_19b.style="display: none; height: 0px;";
+      nascosto_t_pal_20.style="display: none; height: 0px;";
+      nascosto_1_cd_01.style="display: none; height: 0px;";
+      nascosto_1_cd_02.style="display: none; height: 0px;";
+      nascosto_1_cd_03.style="display: none; height: 0px;";
+      nascosto_1_cd_04.style="display: none; height: 0px;";
+      nascosto_1_cd_05.style="display: none; height: 0px;";
+      nascosto_1_cd_06.style="display: none; height: 0px;";
+      nascosto_1_cd_07.style="display: none; height: 0px;";
+      nascosto_1_cd_08.style="display: none; height: 0px;";
+      nascosto_1_cl_01.style="display: none; height: 0px;";
+      nascosto_1_cl_02.style="display: none; height: 0px;";
+      nascosto_1_cl_03.style="display: none; height: 0px;";
+      nascosto_1_cl_04.style="display: none; height: 0px;";
+      nascosto_1_cl_05.style="display: none; height: 0px;";
+      nascosto_1_cl_06.style="display: none; height: 0px;";
+      nascosto_1_cl_07.style="display: none; height: 0px;";
+      nascosto_1_cl_08.style="display: none; height: 0px;";
+      nascosto_1_cl_09.style="display: none; height: 0px;";
+      nascosto_1_cs_01.style="display: none; height: 0px;";
+      nascosto_1_cs_02.style="display: none; height: 0px;";
+      nascosto_1_cs_03.style="display: none; height: 0px;";
+      nascosto_1_cs_04.style="display: none; height: 0px;";
+      nascosto_1_cs_05.style="display: none; height: 0px;";
+      nascosto_1_cs_06.style="display: none; height: 0px;";
+      nascosto_1_cs_07.style="display: none; height: 0px;";
+      nascosto_1_cs_08.style="display: none; height: 0px;";
+      nascosto_1_info_01.style="display: none; height: 0px;";
+      // nascosto_1_info_02a.style="display: none; height: 0px;";
+      nascosto_1_info_02b.style="display: none; height: 0px;";
+      nascosto_1_info_02c.style="display: none; height: 0px;";
+      nascosto_1_info_03.style="display: none; height: 0px;";
+      nascosto_1_info_04.style="display: none; height: 0px;";
+      nascosto_1_info_05.style="display: none; height: 0px;";
+      nascosto_1_info_06.style="display: none; height: 0px;";
+      nascosto_1_info_07.style="display: none; height: 0px;";
+      // nascosto_1_labsf_01a.style="display: none; height: 0px;";
+      nascosto_1_labsf_01b.style="display: none; height: 0px;";
+      nascosto_1_labsf_02.style="display: none; height: 0px;";
+      nascosto_1_labsf_03.style="display: none; height: 0px;";
+      nascosto_1_labsf_04.style="display: none; height: 0px;";
+      nascosto_1_labsf_05.style="display: none; height: 0px;";
+      nascosto_1_labsf_06.style="display: none; height: 0px;";
+      nascosto_1_labsf_07.style="display: none; height: 0px;";
+      nascosto_1_labsf_08.style="display: none; height: 0px;";
+      nascosto_1_labsf_09.style="display: none; height: 0px;";
+      nascosto_1_ling_01.style="display: none; height: 0px;";
+      // nascosto_1_ling_02.style="display: none; height: 0px;";
+      nascosto_1_ling_03.style="display: none; height: 0px;";
+      nascosto_1_ling_04.style="display: none; height: 0px;";
+      nascosto_1_ling_05.style="display: none; height: 0px;";
+      nascosto_1_ling_06.style="display: none; height: 0px;";
+      nascosto_1_ling_07a.style="display: none; height: 0px;";
+      nascosto_1_ling_07b.style="display: none; height: 0px;";
+    </script> -->
+
+    </ul>
+  </div>
+
+  <div id="titleBar">
+    <h1 class="sceneName"></h1>
+  </div>
+
+  <a href="javascript:void(0)" id="autorotateToggle">
+  <!-- <a href="javascript:void(0)" id="autorotateToggle" style="display: none;"> -->
+    <img class="icon off" src="img/play.png">
+    <img class="icon on" src="img/pause.png">
+  </a>
+
+  <a href="javascript:void(0)" id="fullscreenToggle">
+    <img class="icon off" src="img/fullscreen.png">
+    <img class="icon on" src="img/windowed.png">
+  </a>
+
+  <a href="javascript:void(0)" id="sceneListToggle">
+    <img class="icon off" src="img/menu.svg">
+    <img class="icon on" src="img/close.svg">
+  </a>
+
+  <a href="javascript:void(0)" id="viewUp" class="viewControlButton viewControlButton-1">
+    <img class="icon" src="img/up.png">
+  </a>
+  <a href="javascript:void(0)" id="viewDown" class="viewControlButton viewControlButton-2">
+    <img class="icon" src="img/down.png">
+  </a>
+  <a href="javascript:void(0)" id="viewLeft" class="viewControlButton viewControlButton-3">
+    <img class="icon" src="img/left.png">
+  </a>
+  <a href="javascript:void(0)" id="viewRight" class="viewControlButton viewControlButton-4">
+    <img class="icon" src="img/right.png">
+  </a>
+  <a href="javascript:void(0)" id="viewIn" class="viewControlButton viewControlButton-5">
+    <img class="icon" src="img/plus.png">
+  </a>
+  <a href="javascript:void(0)" id="viewOut" class="viewControlButton viewControlButton-6">
+    <img class="icon" src="img/minus.png">
+  </a>
+
+
+  <div class="loader-wrapper">
+    <div style="position: absolute; top: 15%; text-align: center;">
+      <span class="loader-text-large">IL LICEO IN 360°</span><br/>
+      <span class="loader-text-small">Un click per visitare il Piranesi</span>
+    </div>
+
+    <div style="position: absolute; top: 50%; text-align: center;">
+      <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+      <div style="position: relative; padding-top: 10%;">
+        <span style="font-style:normal; font-weight:900; font-size:25px; font-family:Montserrat;color:#fff">Caricamento...</span><br/>
+      </div>
+    </div>
+
+    <div style="position: absolute; bottom: 2%;">
+      <span style="font-style:normal; font-weight:400; font-size:15px; font-family:Montserrat Medium;color:#fff; opacity: 100%;">&#169; 2022 Giovanni Scovotto</span><br/></SPAN>
+    </div>
+
+  </div>
+
+
+  <script src="vendor/screenfull.min.js"></script>
+  <script src="vendor/bowser.min.js"></script>
+  <script src="vendor/marzipano.js"></script>
+
+  <script src="data.js"></script>
+
+  <script>
+    document.title = APP_DATA.name;
+
+    var el = document.querySelector('#sceneList ul');
+
+    // APP_DATA.scenes.forEach(i => {
+    //   var a = document.createElement('a');
+    //   var li = document.createElement('li');
+
+    //   a.classList.add('scene');
+    //   a.setAttribute('data-id', i.id);
+    //   a.setAttribute('href', 'javascript:void(0)');
+
+    //   li.classList.add('text');
+    //   li.innerHTML = i.name;
+
+    //   a.appendChild(li);
+    //   el.appendChild(a);
+
+    // });
+  </script>
+
+  <script>
+
+    var delayInMilliseconds = 6000; // 6 seconds
+
+    $(window).on("load",function(){
+      $(".loader-wrapper").fadeOut("slow");
+    });
+
+    setTimeout(function() {
+      $(".loader-wrapper").fadeOut("slow");
+    }, delayInMilliseconds);
+
+  </script>
+
+  <script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.15.0/firebase-analytics.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+
+    // Your web app's Firebase configuration
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+    const firebaseConfig = {
+      apiKey: "AIzaSyBgkn8jMwjBEEh5TMbIVhFupCY7hXsrtVU",
+      authDomain: "liceo-in-360.firebaseapp.com",
+      projectId: "liceo-in-360",
+      storageBucket: "liceo-in-360.appspot.com",
+      messagingSenderId: "840727636386",
+      appId: "1:840727636386:web:0edcdb05f9363e35dceafb",
+      measurementId: "G-3CDSGZ1ZJX"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
+
+  <script src="index.js"></script>
+
+</body>
+
+</html>

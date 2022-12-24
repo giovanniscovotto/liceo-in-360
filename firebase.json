@@ -1,0 +1,30 @@
+{
+  "hosting": [ 
+
+    {
+      "target": "liceo",
+        "public": "app-files",
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+        ]
+      },
+
+    {
+      "target": "liceo-in-360",
+        "public": "app-files",
+        "rewrites": [ {
+            "source": "**",
+            "destination": "/index.html"
+          } ],
+        "ignore": [
+          "firebase.json",
+          "**/.*",
+          "**/node_modules/**"
+          
+      ]
+    }
+    
+  ]
+}

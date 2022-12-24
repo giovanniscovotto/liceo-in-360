@@ -1,0 +1,17 @@
+{
+  "HEX": {
+    "background": "#303033",
+    "primary": "#ff9900",
+    "background-darker": "#232325"
+  },
+  "RGB": {
+    "background": "(48, 48, 51)",
+    "primary": "(255, 153, 0)",
+    "background-darker": "(35, 35, 37)"
+  },
+  "HSL": {
+    "background": "(240, 3%, 19%)",
+    "primary": "(36, 100%, 50%)",
+    "background-darker": "(240, 3%, 14%)"
+  }
+}
