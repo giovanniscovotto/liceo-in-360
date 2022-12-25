@@ -35,4 +35,4 @@ Mappatura in 360° della sede principale del liceo Piranesi, in via Sandro Perti
 ---
 ### 📱 Screenshot
 
-![](https://image.link.here)
+![](app-files/img/Screenshot_mockup.png)
