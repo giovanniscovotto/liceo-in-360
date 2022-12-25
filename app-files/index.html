@@ -28,19 +28,22 @@
   <script>
 
     var loadingMax = 5000; // 5 seconds
-    var loadingMin = 1000; // 1 second
+    var loadingMin = 2000; // 2 seconds
 
     function hideLoader() {
       $(".loader-wrapper").hide("slow");
     };
 
-    setTimeout(hideLoader, loadingMax);
+    // Welcome screen duration based on random timing
+    var loadingRand = Math.floor(Math.random() * (max - min +1)) + min;
+    setTimeout(hideLoader, loadingRand);
     
-    $(window).on("load",function(){
-      if($(".loader-wrapper").not(":hidden")) {
-        setTimeout(hideLoader, loadingMin);
-      }
-    });
+    // Welcome screen duration based on page loading
+    // $(window).on("load",function(){
+    //   if($(".loader-wrapper").not(":hidden")) {
+    //     setTimeout(hideLoader, loadingMin);
+    //   }
+    // });
 
   </script>
   <div class="loader-wrapper">
