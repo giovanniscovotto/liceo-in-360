@@ -625,13 +625,13 @@
 
     var delayInMilliseconds = 6000; // 6 seconds
 
-    $(window).on("load",function(){
-      $(".loader-wrapper").fadeOut("slow");
-    });
-
     setTimeout(function() {
       $(".loader-wrapper").fadeOut("slow");
     }, delayInMilliseconds);
+
+    $(window).on("load",function(){
+      $(".loader-wrapper").fadeOut("slow");
+    });
 
   </script>
 
