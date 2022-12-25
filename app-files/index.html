@@ -30,12 +30,12 @@
     var delayInMilliseconds = 6000; // 6 seconds
 
     setTimeout(function() {
-      $(".loader-wrapper").fadeOut("slow");
+      $(".loader-wrapper").hide("slow");
     }, delayInMilliseconds);
 
     $(window).on("load",function(){
       if($(".loader-wrapper").is(":visible")) {
-        $(".loader-wrapper").fadeOut("slow");
+        $(".loader-wrapper").hide("slow");
       } else {}
     });
 
