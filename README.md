@@ -7,7 +7,7 @@
 ### 📄 Descrizione
 Mappatura in 360° della sede principale del liceo Piranesi, in via Sandro Pertini.
 
-<table><tr><th colspan=2 style="text-align: center; font-size: 25px;">[🔗](https://piranesi.page.link/3d) Disponibile online</th></tr><tr><th style="text-align: center; width: 50%; font-size: 17px;">Link<br><a style="color: #ff9900;" href="https://piranesi.page.link/3d" target="_blank" rel="noreferrer">piranesi.page.link/3d</a></th><td rowspan=2  style="text-align: center; padding: 20px;"><a href="https://piranesi.page.link/3d" target="_blank" rel="noreferrer"> <img src="https://i.ibb.co/MRCz9vR/QR.png" alt="css3" width="200" height="200"/> </a></td></tr></table>
+<table><tr><th colspan=2 style="text-align: center; font-size: 25px;">🔗 Disponibile online</th></tr><tr><th style="text-align: center; width: 50%; font-size: 17px;">Link<br><a style="color: #ff9900;" href="https://piranesi.page.link/3d" target="_blank" rel="noreferrer">piranesi.page.link/3d</a></th><td rowspan=2  style="text-align: center; padding: 20px;"><a href="https://piranesi.page.link/3d" target="_blank" rel="noreferrer"> <img src="https://i.ibb.co/MRCz9vR/QR.png" alt="css3" width="200" height="200"/> </a></td></tr></table>
 
 ---
 ### 👨‍💻 Autore 
