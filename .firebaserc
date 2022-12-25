@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "liceo-in-360"
+  },
+  "targets": {
+    "liceo-in-360": {
+      "hosting": {
+        "liceo": [
+          "liceo"
+        ],
+        "liceo-in-360": [
+          "liceo-in-360"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
