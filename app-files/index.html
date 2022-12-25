@@ -33,11 +33,15 @@
       $(".loader-wrapper").hide("slow");
     }, delayInMilliseconds);
 
-    $(window).on("load",function(){
-      if($(".loader-wrapper").is(":visible")) {
-        $(".loader-wrapper").hide("slow");
-      } else {}
-    });
+    setTimeout(function() {
+      $(window).on("load",function(){
+        if($(".loader-wrapper").is(":hidden")) {
+          
+        } else {
+          $(".loader-wrapper").hide("slow");
+        }
+      });
+    }, delayInMilliseconds/2);
 
   </script>
   <div class="loader-wrapper">
