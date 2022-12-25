@@ -27,21 +27,20 @@
   <!-- Loader -->
   <script>
 
-    var delayInMilliseconds = 6000; // 6 seconds
+    var loadingMax = 5000; // 5 seconds
+    var loadingMin = 1000; // 1 second
 
-    setTimeout(function() {
+    function hideLoader() {
       $(".loader-wrapper").hide("slow");
-    }, delayInMilliseconds);
+    };
 
-    setTimeout(function() {
-      $(window).on("load",function(){
-        if($(".loader-wrapper").is(":hidden")) {
-          
-        } else {
-          $(".loader-wrapper").hide("slow");
-        }
-      });
-    }, delayInMilliseconds/2);
+    setTimeout(hideLoader, loadingMax);
+    
+    $(window).on("load",function(){
+      if($(".loader-wrapper").not(":hidden")) {
+        setTimeout(hideLoader, loadingMin);
+      }
+    });
 
   </script>
   <div class="loader-wrapper">
@@ -60,8 +59,8 @@
     <div style="position: absolute; bottom: 2%;">
       <span style="font-style:normal; font-weight:400; font-size:15px; font-family:Montserrat Medium;color:#fff; opacity: 100%;">&#169; 2022 Giovanni Scovotto</span><br/></SPAN>
     </div>
-
   </div>
+  <!-- /Loader -->
 
 
   <div id="pano"></div>
