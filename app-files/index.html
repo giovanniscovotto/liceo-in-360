@@ -34,7 +34,9 @@
     }, delayInMilliseconds);
 
     $(window).on("load",function(){
-      $(".loader-wrapper").fadeOut("slow");
+      if($(".loader-wrapper").is(":visible")) {
+        $(".loader-wrapper").fadeOut("slow");
+      } else {}
     });
 
   </script>
