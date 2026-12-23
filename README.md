@@ -11,7 +11,7 @@ Mappatura in 360° della sede principale del liceo Piranesi, in via Sandro Perti
 
 ---
 ### 👨‍💻 Autore 
-- 👨 Giovanni Scovotto [[@zgiov](https://github.com/zgiov)]
+- 👨 Giovanni Scovotto [[@giovanniscovotto](https://github.com/giovanniscovotto)]
 
 - 📧 [Per problemi / domande](mailto:liceoin360@giovanniscovotto.eu.org)
 
